@@ -1,0 +1,35 @@
+2026-12-11 15:06:11,830 - INFO - ETL pipeline started.
+2026-12-11 15:06:11,830 - INFO - Extracted 10 records.
+2026-12-11 15:06:11,920 - INFO - Transformed 10 records.
+2026-12-11 15:06:11,998 - INFO - Database contains 10 records.
+2026-12-11 15:06:11,998 - INFO - ETL pipeline completed successfully.
+2026-12-11 15:08:24,028 - INFO - ETL pipeline started.
+2026-12-11 15:08:24,033 - INFO - Extracted 10 records.
+2026-12-11 15:08:24,048 - INFO - Transformed 10 records.
+2026-12-11 15:08:24,057 - INFO - Database contains 10 records.
+2026-12-11 15:08:24,095 - INFO - Sales report generated: C:\Users\DELL\Desktop\Datheon_Data_Engineering_Internship\Task-3-Automated-ETL-Pipeline\reports\sales_report_20261211_150824.csv
+2026-12-11 15:08:24,095 - INFO - ETL pipeline completed successfully.
+2026-12-11 15:11:23,547 - INFO - ETL pipeline started.
+2026-12-11 15:11:23,547 - INFO - Extracted 10 records.
+2026-12-11 15:11:23,572 - INFO - Transformed 10 records.
+2026-12-11 15:11:23,583 - INFO - Database contains 10 records.
+2026-12-11 15:11:23,631 - INFO - Sales report generated: C:\Users\DELL\Desktop\Datheon_Data_Engineering_Internship\Task-3-Automated-ETL-Pipeline\reports\sales_report_20261211_151123.csv
+2026-12-11 15:11:23,634 - INFO - ETL pipeline completed successfully.
+2026-12-11 15:14:06,240 - INFO - ETL pipeline started.
+2026-12-11 15:14:06,262 - INFO - Extracted 10 records.
+2026-12-11 15:14:06,301 - INFO - Transformed 10 records.
+2026-12-11 15:14:06,318 - INFO - Database contains 10 records.
+2026-12-11 15:14:06,375 - INFO - Sales report generated: C:\Users\DELL\Desktop\Datheon_Data_Engineering_Internship\Task-3-Automated-ETL-Pipeline\reports\sales_report_20261211_151406.csv
+2026-12-11 15:14:06,376 - INFO - ETL pipeline completed successfully.
+2026-12-11 15:14:13,999 - INFO - ETL pipeline started.
+2026-12-11 15:14:14,006 - INFO - Extracted 10 records.
+2026-12-11 15:14:14,025 - INFO - Transformed 10 records.
+2026-12-11 15:14:14,029 - INFO - Database contains 10 records.
+2026-12-11 15:14:14,070 - INFO - Sales report generated: C:\Users\DELL\Desktop\Datheon_Data_Engineering_Internship\Task-3-Automated-ETL-Pipeline\reports\sales_report_20261211_151414.csv
+2026-12-11 15:14:14,070 - INFO - ETL pipeline completed successfully.
+2026-12-11 15:51:53,041 - INFO - ETL pipeline started.
+2026-12-11 15:51:53,076 - INFO - Extracted 10 records.
+2026-12-11 15:51:53,154 - INFO - Transformed 10 records.
+2026-12-11 15:51:53,209 - INFO - Database contains 10 records.
+2026-12-11 15:51:53,307 - INFO - Sales report generated: C:\Users\DELL\Desktop\Datheon_Data_Engineering_Internship\Task-3-Automated-ETL-Pipeline\reports\sales_report_20261211_155153.csv
+2026-12-11 15:51:53,307 - INFO - ETL pipeline completed successfully.

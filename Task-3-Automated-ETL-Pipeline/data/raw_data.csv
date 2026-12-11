@@ -1,0 +1,11 @@
+order_id,customer_name,product,quantity,unit_price,order_date,region
+1001,Kevin,Laptop,2,55000,2026-12-01,Chennai
+1002,Aswathy,Mouse,5,500,2026-12-02,Coimbatore
+1003,Deepak,Keyboard,3,1200,2026-12-03,Bangalore
+1004,Swetha,Monitor,2,8500,2026-12-04,Chennai
+1005,Roshini,Headphones,4,1800,2026-12-05,Hyderabad
+1006,Manav,Laptop,1,55000,2026-12-06,Bangalore
+1007,Ranjit,Mouse,6,500,2026-12-07,Chennai
+1008,Kevin,Keyboard,2,1200,2026-12-08,Coimbatore
+1009,Aswathy,Monitor,1,8500,2026-12-09,Hyderabad
+1010,Deepak,Headphones,3,1800,2026-12-10,Bangalore

@@ -1,0 +1,26 @@
+AUTOMATED DATA CLEANING REPORT
+=============================================
+Original records: 21
+Initial schema validation: PASSED
+Duplicate records removed: 1
+Invalid dates detected: 1
+Invalid amounts detected: 1
+Invalid quantities detected: 1
+Invalid records removed: 2
+Final records: 18
+Records removed in total: 3
+Remaining missing values: 0
+Duplicate transaction IDs: 0
+
+FINAL COLUMN DATA TYPES
+-----------------------------------
+Transaction_ID       string
+Customer_Name        string
+Email                string
+Transaction_Date     string
+Amount              float64
+Quantity              int64
+dtype: object
+
+FINAL DATA QUALITY VALIDATION: PASSED
+DATA CLEANING STATUS: SUCCESS

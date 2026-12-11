@@ -1,0 +1,22 @@
+Transaction_ID,Customer_Name,Email,Transaction_Date,Amount,Quantity
+T001,Kevin,kevin@gmail.com,2026-01-10,"₹1,200",2
+T002,Aswathy,aswathy@gmail.com,10/02/2026,1500,3
+T003,,unknown,2026/03/15,"INR 2,500",1
+T004,Deepak,deepak@gmail.com,"April 5, 2026","₹3,000",4
+T005,Swetha,swetha@gmail.com,2026-05-20,2000,2
+T006,Roshini,roshini@gmail.com,21-06-2026,"INR 1,800",5
+T007,Manav,manav@gmail.com,2026/07/12,₹950,1
+T008,Kevin,kevin@gmail.com,2026-08-01,1200,2
+T009,Ranjit,ranjit@gmail.com,09/09/2026,"₹2,200",3
+T010,,,,,2
+T011,Aswathy,ASWATHY@gmail.com,2026-10-11,"₹1,500",4
+T012,Deepak,deepak@gmail.com,12-11-2026,2500,1
+T013,Swetha,swetha@gmail.com,2026/12/01,"INR 3,500",2
+T014,Roshini,roshini@gmail.com,"December 5, 2026","₹4,000",3
+T015,Manav,manav@gmail.com,2026-12-08,1800,5
+T016,Kevin,kevin@gmail.com,2026-01-10,"₹1,200",2
+T017,Ranjit,ranjit@gmail.com,2026-02-15,"₹2,100",3
+T018,Deepak,deepak@gmail.com,2026-03-20,"INR 2,800",-1
+T019,Aswathy,aswathy@gmail.com,2026-04-10,"₹3,200",2
+T020,Swetha,swetha@gmail.com,2026-05-15,"₹2,600",4
+T001,Kevin,kevin@gmail.com,2026-01-10,"₹1,200",2
