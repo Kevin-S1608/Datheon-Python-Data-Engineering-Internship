@@ -34,7 +34,7 @@ A Python-based web scraping project designed to collect information from paginat
 
 **🛠️ Technologies:** Python · Requests · BeautifulSoup · CSV · JSON
 
-📂 **Project Folder:** [`Task-1-Web-Scraping`](./Task-1-Web-Scraping/)
+🔗 **Explore Project:** [Datheon Web Scraping Repository](https://github.com/Kevin-S1608/Datheon-Web-Scraping)
 
 ---
 
@@ -53,7 +53,7 @@ A Python data-cleaning solution developed to identify, handle, and report common
 
 **🛠️ Technologies:** Python · Pandas · CSV · Data Validation
 
-📂 **Project Folder:** [`Task-2-Data-Cleaning`](./Task-2-Data-Cleaning/)
+🔗 **Explore Project:** [Datheon Data Cleaning Repository](https://github.com/Kevin-S1608/Datheon-Data-Cleaning)
 
 ---
 
@@ -73,7 +73,7 @@ An end-to-end automated ETL pipeline that extracts raw sales data, transforms it
 
 **🛠️ Technologies:** Python · Pandas · SQLite · Schedule · Logging
 
-📂 **Project Folder:** [`Task-3-Automated-ETL-Pipeline`](./Task-3-Automated-ETL-Pipeline/)
+🔗 **Explore Project:** [Datheon Automated ETL Pipeline Repository](https://github.com/Kevin-S1608/Datheon-Automated-ETL-Pipeline)
 
 ---
 
