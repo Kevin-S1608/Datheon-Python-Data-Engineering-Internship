@@ -1,92 +1,140 @@
 # 🚀 Datheon | Python for Data Engineering & Automation Internship
 
-> 📚 A centralized portfolio of all tasks, projects, source code, and deliverables completed as part of the **Datheon Python for Data Engineering & Automation Internship**.
+> 📚 A consolidated portfolio showcasing the projects, source code, implementations, and deliverables completed during the **Datheon Python for Data Engineering & Automation Internship**.
 
-This repository serves as the single reference point for the work completed throughout the internship. Each task is documented with its objective, implementation, tools, and deliverables.
+This repository brings together three hands-on Python projects demonstrating practical skills in web scraping, data cleaning, data engineering, database management, and workflow automation.
 
 ---
 
 ## 🧑‍💻 Internship Details
 
-| 📌 Detail | 📝 Information |
+| 📌 Detail | Information |
 |---|---|
 | 🏢 Organization | Datheon |
 | 🎓 Internship | Python for Data Engineering & Automation |
 | 🆔 Internship ID | DT-2026-4V72U |
 | 💻 Domain | Python · Data Engineering · Automation |
-| 📦 Total Tasks | 4 |
-| 🔄 Current Status | In Progress |
+| 📦 Projects Completed | 3 |
+| ✅ Project Status | All 3 Projects Completed |
 
 ---
 
-## 🗂️ Internship Tasks
+## 🗂️ Internship Projects
 
-### 🕸️ Task 01 — Web Scraping
-<kbd>✅ Completed</kbd>
+### 🕷️ Project 01 — Web Scraping
+**Status:** ✅ Completed
 
-A Python web-scraping project focused on collecting information from paginated web pages and organizing the extracted data into structured formats.
+A Python-based web scraping project designed to collect information from paginated web pages and convert extracted information into structured datasets.
 
-**✨ Key work**
-- 🌐 Fetching web pages with Python Requests
-- 🥣 Parsing HTML using BeautifulSoup
-- 📄 Handling paginated content
-- 🧾 Structuring and exporting extracted data
-- 📁 Saving results in CSV and JSON formats
+**✨ Key Features**
+- 🌐 Automated web data extraction.
+- 📄 Handling paginated web pages.
+- 📊 Exporting collected information into CSV.
+- 🔗 Supporting structured JSON output.
 
-🔗 **Project repository:** [Datheon-Web-Scraping](https://github.com/Kevin-S1608/Datheon-Web-Scraping)
+**🛠️ Technologies:** Python · Requests · BeautifulSoup · CSV · JSON
 
----
-
-### 🧹 Task 02 — Automated Data Cleaning
-<kbd>✅ Completed</kbd>
-
-A Python data-cleaning project that identifies common data-quality issues and produces a report summarizing the cleaning process.
-
-**✨ Key work**
-- 🔍 Detecting duplicate records
-- 🗓️ Identifying invalid date values
-- 💰 Validating amount fields
-- 🔢 Validating quantity fields
-- 🧽 Handling invalid records
-- 📊 Generating an automated cleaning summary
-
-🔗 **Project repository:** [Datheon-Data-Cleaning](https://github.com/Kevin-S1608/Datheon-Data-Cleaning)
+📂 **Project Folder:** [`Task-1-Web-Scraping`](./Task-1-Web-Scraping/)
 
 ---
 
-### ⚙️ Task 03 — Coming Soon
-<kbd>⏳ Upcoming</kbd>
+### 🧹 Project 02 — Automated Data Cleaning
+**Status:** ✅ Completed
 
-Project overview, implementation details, tools, and deliverables will be documented here after completion.
+A Python data-cleaning solution developed to identify, handle, and report common data-quality issues in datasets.
+
+**✨ Key Features**
+- 🔍 Detecting duplicate records.
+- 📅 Identifying invalid date values.
+- 💰 Validating amount fields.
+- 🔢 Validating quantity fields.
+- 🧽 Handling invalid and inconsistent records.
+- 📊 Generating automated data-cleaning reports.
+
+**🛠️ Technologies:** Python · Pandas · CSV · Data Validation
+
+📂 **Project Folder:** [`Task-2-Data-Cleaning`](./Task-2-Data-Cleaning/)
 
 ---
 
-### 🚀 Task 04 — Coming Soon
-<kbd>⏳ Upcoming</kbd>
+### ⚙️ Project 03 — Automated ETL Pipeline
+**Status:** ✅ Completed
 
-Project overview, implementation details, tools, and deliverables will be documented here after completion.
+An end-to-end automated ETL pipeline that extracts raw sales data, transforms it through data validation and cleaning, loads it into an SQLite database, and generates sales reports.
+
+**✨ Key Features**
+- 📥 Automated data extraction from CSV files.
+- 🧹 Data cleaning and transformation.
+- 🗄️ SQLite database integration.
+- 🔄 Duplicate-safe database loading using UPSERT.
+- ⏰ Scheduled pipeline execution.
+- 📝 Automated logging and error handling.
+- 📈 Sales summaries and regional revenue reports.
+
+**🛠️ Technologies:** Python · Pandas · SQLite · Schedule · Logging
+
+📂 **Project Folder:** [`Task-3-Automated-ETL-Pipeline`](./Task-3-Automated-ETL-Pipeline/)
 
 ---
 
 ## 🛠️ Technologies & Tools
 
-- 🐍 **Python** — Core programming language
-- 🌐 **Requests** — HTTP requests and webpage retrieval
-- 🥣 **BeautifulSoup** — HTML parsing and extraction
-- 🧰 **Pandas / Python data-processing tools** — Data handling where applicable
-- 📄 **CSV & JSON** — Structured data formats
-- 💻 **Visual Studio Code** — Development environment
-- 🌿 **Git & GitHub** — Version control and project hosting
+| Category | Technologies |
+|---|---|
+| Programming | Python |
+| Web Scraping | Requests, BeautifulSoup |
+| Data Processing | Pandas |
+| Data Storage | SQLite, CSV, JSON |
+| Automation | Python Schedule |
+| Development | VS Code |
+| Version Control | Git & GitHub |
 
 ---
 
-## 🎯 Internship Learning Goals
+## 🎯 Key Learning Outcomes
 
-- 💡 Apply Python concepts to practical engineering tasks.
-- 🔎 Extract and process data from real-world sources.
-- 🧹 Improve data quality through validation and cleaning.
-- ⚙️ Build useful, repeatable automation workflows.
-- 📘 Document implementations and maintain organized project deliverables.
+- 🌐 Understanding automated web data extraction.
+- 🧹 Performing data cleaning and validation.
+- 📊 Working with structured datasets.
+- 🗄️ Managing data using relational databases.
+- ⚙️ Building reusable ETL workflows.
+- ⏰ Implementing scheduled automation.
+- 📝 Maintaining organized project documentation.
+- 🚀 Developing practical Python-based solutions.
+
+---
+
+## 📁 Repository Structure
+
+```text
+Datheon-Python-Data-Engineering-Internship/
+│
+├── Task-1-Web-Scraping/
+│   ├── data/
+│   ├── scraper.py
+│   ├── requirements.txt
+│   └── README.md
+│
+├── Task-2-Data-Cleaning/
+│   ├── data/
+│   ├── reports/
+│   ├── cleaning.py
+│   ├── generate_dataset.py
+│   ├── requirements.txt
+│   └── README.md
+│
+├── Task-3-Automated-ETL-Pipeline/
+│   ├── data/
+│   ├── database/
+│   ├── logs/
+│   ├── reports/
+│   ├── src/
+│   ├── main.py
+│   ├── requirements.txt
+│   └── README.md
+│
+└── README.md
+```
 
 ---
 
@@ -99,6 +147,6 @@ Project overview, implementation details, tools, and deliverables will be docume
 
 ---
 
-📌 **Repository updates:** This repository will be updated as each internship task is completed, bringing all four task summaries and deliverables together in one place.
+⭐ **Thank you for visiting!** This repository documents my hands-on learning journey and practical project implementations during the Datheon Python for Data Engineering & Automation Internship.
 
-⭐ Thank you for visiting!
+**Built with Python. Driven by curiosity. Focused on engineering solutions.** 🚀
