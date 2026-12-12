@@ -47,6 +47,14 @@ An end-to-end ETL pipeline that extracts sales data, transforms and validates re
 - **9.5/10 Composite Audit Score** for internship performance and project submissions.
 - **Official Letter of Recommendation (LOR)** awarded by Datheon in recognition of the internship work.
 
+## 📜 Internship Completion Certificate
+
+**Python for Data Engineering & Automation Internship** · 4 Weeks · Completed December 11, 2026
+
+![Datheon Internship Completion Certificate](./Internship%20Completion%20Certificate.png)
+
+[View the certificate file](./Internship%20Completion%20Certificate.png)
+
 ## 🛠️ Skills & Tools Demonstrated
 
 - Python programming and modular scripting
