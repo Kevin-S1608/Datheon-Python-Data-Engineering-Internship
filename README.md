@@ -41,6 +41,12 @@ An end-to-end ETL pipeline that extracts sales data, transforms and validates re
 | Domain | Python · Data Engineering · Automation |
 | Completed Tasks | 3 |
 
+## 🏆 Honors & Recognition
+
+- **Grade A+ — Distinction with High Honors**
+- **9.5/10 Composite Audit Score** for internship performance and project submissions.
+- **Official Letter of Recommendation (LOR)** awarded by Datheon in recognition of the internship work.
+
 ## 🛠️ Skills & Tools Demonstrated
 
 - Python programming and modular scripting
